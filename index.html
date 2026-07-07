@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Татуировщик, живописец, график | Портфолио</title>
+    <meta name="description" content="Личный сайт профессионального татуировщика, живописца и графика: био, тату-портфолио, артворки и контакты студии.">
+    <meta name="theme-color" content="#f8f8f4">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Татуировщик, живописец, график">
+    <meta property="og:description" content="Минималистичное портфолио тату и артворков.">
+    <meta property="og:image" content="assets/tattoo/tattoo-polyakov-01.jpg">
+    <link rel="canonical" href="/">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "jobTitle": ["Tattoo artist", "Painter", "Graphic artist"],
+        "description": "Профессиональный татуировщик, живописец и график с тату-студией.",
+        "knowsAbout": ["tattoo", "painting", "graphic art", "contemporary art"]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">К содержанию</a>
+    <header class="site-header" data-header>
+      <a class="brand" href="#/bio" aria-label="На главную">
+        <span class="brand-mark">T/A</span>
+        <span class="brand-copy">Tattoo<br>Artwork</span>
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="#/bio" data-route-link="bio">Био</a>
+        <a href="#/tattoo" data-route-link="tattoo">Тату</a>
+        <a href="#/artwork" data-route-link="artwork">Артворк</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="view view-bio" data-view="bio" aria-labelledby="bio-title">
+        <div class="bio-layout">
+          <div class="bio-copy reveal">
+            <p class="eyebrow">Private studio / tattoo / painting / graphics</p>
+            <h1 id="bio-title">Татуировщик, живописец, график.</h1>
+            <p class="lead">
+              Личная практика на стыке татуировки, живописи и графики: чистая линия,
+              внимательная работа с телом, спокойная композиция и визуальная ясность.
+            </p>
+            <div class="bio-actions" aria-label="Разделы портфолио">
+              <a class="text-link" href="#/tattoo">Смотреть тату</a>
+              <a class="text-link" href="#/artwork">Смотреть артворки</a>
+            </div>
+          </div>
+          <figure class="bio-image reveal">
+            <img src="assets/artwork/artwork-artwork-02-01.jpg" alt="Фрагмент артворка" loading="eager">
+            <figcaption>Portfolio / selected works</figcaption>
+          </figure>
+        </div>
+
+        <section class="statement reveal" aria-label="О практике">
+          <p>
+            В тату-практике важны точность, масштаб и естественное движение изображения
+            вместе с телом. В артворках остаются те же принципы: монохром, фактура,
+            пауза, линия и пространство вокруг нее.
+          </p>
+        </section>
+      </section>
+
+      <section class="view gallery-view" data-view="tattoo" hidden aria-labelledby="tattoo-title">
+        <div class="section-head reveal">
+          <p class="eyebrow">Selected tattoo works</p>
+          <h1 id="tattoo-title">Тату</h1>
+          <p>Серии объединены по имени файла: несколько фотографий одной работы открываются как единая карточка.</p>
+        </div>
+        <div class="gallery-grid" data-gallery="tattoo"></div>
+      </section>
+
+      <section class="view gallery-view" data-view="artwork" hidden aria-labelledby="artwork-title">
+        <div class="section-head reveal">
+          <p class="eyebrow">Paintings / drawings / studies</p>
+          <h1 id="artwork-title">Артворк</h1>
+          <p>Личная подборка работ в формате спокойного архива: изображение, подпись, просмотр без лишнего шума.</p>
+        </div>
+        <div class="gallery-grid" data-gallery="artwork"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <p class="footer-title">Studio contacts</p>
+        <p>Запись, эскизы, живопись, графика.</p>
+      </div>
+      <nav class="socials" aria-label="Социальные сети">
+        <a href="https://instagram.com/" target="_blank" rel="noreferrer">Instagram</a>
+        <a href="https://t.me/" target="_blank" rel="noreferrer">Telegram</a>
+        <a href="https://behance.net/" target="_blank" rel="noreferrer">Behance</a>
+        <a href="mailto:hello@example.com">Email</a>
+      </nav>
+    </footer>
+
+    <div class="lightbox" data-lightbox hidden aria-modal="true" role="dialog" aria-label="Предпросмотр работы">
+      <button class="lightbox-close" type="button" data-lightbox-close aria-label="Закрыть">×</button>
+      <button class="lightbox-nav prev" type="button" data-lightbox-prev aria-label="Предыдущая работа">←</button>
+      <figure class="lightbox-figure">
+        <img data-lightbox-image src="" alt="">
+        <figcaption data-lightbox-caption></figcaption>
+      </figure>
+      <button class="lightbox-nav next" type="button" data-lightbox-next aria-label="Следующая работа">→</button>
+      <div class="lightbox-thumbs" data-lightbox-thumbs aria-label="Миниатюры"></div>
+    </div>
+
+    <script src="site-data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
